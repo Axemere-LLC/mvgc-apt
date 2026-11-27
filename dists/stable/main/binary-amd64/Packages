@@ -1,0 +1,16 @@
+Package: mvgc-gateway
+Version: 1.10.2
+Architecture: amd64
+Architecture-Variant: amd64v1
+Maintainer: MVGC <ops@mvgc.io>
+Installed-Size: 62401
+Homepage: https://github.com/Axemere-LLC/mvgc
+Priority: optional
+Section: 
+Filename: pool/main/m/mvgc-gateway/mvgc-gateway_1.10.2_amd64.deb
+Size: 20544420
+SHA256: 13f3baf3adc97e68b5ce492e36045e9a887ba217346ef9936da96fcc63eea4a4
+SHA1: da407509caeb3bbe459c0625bdfeb3d745818d82
+MD5sum: a77bcadfa1ca1d33b26aecd70208bef8
+Description: MVGC AI API enforcement gateway
+
