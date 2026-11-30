@@ -14,17 +14,17 @@ MD5sum: 01911536b77b332a8ba79ac82497d95d
 Description: MVGC Console web dashboard
 
 Package: mvgc-gateway
-Version: 1.10.5
+Version: 1.10.6
 Architecture: arm64
 Maintainer: MVGC <ops@mvgc.io>
-Installed-Size: 58562
+Installed-Size: 58754
 Homepage: https://github.com/Axemere-LLC/mvgc
 Priority: optional
 Section: 
-Filename: pool/main/m/mvgc-gateway/mvgc-gateway_1.10.5_arm64.deb
-Size: 18598700
-SHA256: 7309c99e31730fbdf03bab5e9a0cfdff4c78d0278e01018c337e046c2ea97e60
-SHA1: 9dc761ef1f24f903d64d3c8f099bc7f7f23c8936
-MD5sum: 00323ed9d5352ca19aeda41b8e955a0c
+Filename: pool/main/m/mvgc-gateway/mvgc-gateway_1.10.6_arm64.deb
+Size: 18672190
+SHA256: a78741568e3037ca8bb3267d3fcc47fa8d350d8dcb313418f942f99016914597
+SHA1: addf55997bf4542198906dfbf3bd57ed5f89cc65
+MD5sum: 80c3fcc53725484fdc3de31298b32156
 Description: MVGC AI API enforcement gateway
 
